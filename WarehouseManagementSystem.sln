@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35425.106
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WarehouseManagementSystem", "WarehouseManagementSystem\WarehouseManagementSystem.csproj", "{79B0C671-A20D-4623-8184-B4D0A279C087}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{79B0C671-A20D-4623-8184-B4D0A279C087}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79B0C671-A20D-4623-8184-B4D0A279C087}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79B0C671-A20D-4623-8184-B4D0A279C087}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79B0C671-A20D-4623-8184-B4D0A279C087}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {53406DA8-CE34-471B-9D07-F69B52435107}
+	EndGlobalSection
+EndGlobal
